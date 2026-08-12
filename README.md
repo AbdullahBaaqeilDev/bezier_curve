@@ -53,6 +53,7 @@ pip install pygame numpy
 
 - Left-click + drag: move nearest control point
 - Right-click: 
+- Mouse-scroll: zoom in/out
 - Delete / Backspace: 
 - Space: loop through info profiles
 
