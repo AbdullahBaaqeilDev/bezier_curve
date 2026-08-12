@@ -1,6 +1,6 @@
 import pygame
 import pygame.gfxdraw as draw
-from pygame.math import Vector2, lerp
+from pygame.math import Vector2
 from settings import *
 
 

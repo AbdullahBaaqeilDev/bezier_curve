@@ -201,6 +201,8 @@ class CubicBezier:
 
         return pygame.Rect(minX, minY, maxX - minX, maxY - minY)
 
+    # TODO: instead of one function for each derivative make one function called draw_derivative that takes n as the derivative power 
+
     def draw_velocity(self) -> None:
         if self.stop_at_index >= 2:
             v = self.get_velocity()
@@ -350,21 +352,6 @@ class CubicBezier:
             curve.draw_point(
                 self.window, p, POINT_RADIUS_1, CONTROL_POINTS_COLOR, False
             )
-
-    def draw_all_points(self) -> None:
-        self.draw_curve()
-        self.draw_connection_points()
-
-    def draw_all_info(self) -> None:
-        self.draw_velocity()
-        self.draw_acceleration()
-        self.draw_jolt()
-
-        self.draw_tangent()
-        self.draw_normal()
-        self.draw_curvature()
-
-        self.draw_bounding_box()
 
     def draw_info_by_name(self, names: list[str]) -> None:
         for name in names:
